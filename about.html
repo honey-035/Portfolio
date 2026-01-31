@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About | Honey Sadnani</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body class="font-body bg-white text-gray-700 dark:bg-[#0b1220] dark:text-gray-300 transition-colors duration-300">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="fixed w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur
+border-b border-gray-200 dark:border-gray-700 z-50">
+
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="font-heading text-xl font-semibold text-gray-900 dark:text-white">
+      Honey<span class="text-indigo-600 dark:text-indigo-400">.</span>
+    </h1>
+
+    <ul class="hidden md:flex space-x-8 text-sm text-gray-600 dark:text-gray-300">
+      <li><a href="index.html" class="hover:text-indigo-500">Home</a></li>
+      <li><a href="about.html" class="text-indigo-500 font-medium">About</a></li>
+      <li><a href="projects.html" class="hover:text-indigo-500">Projects</a></li>
+      <li><a href="contact.html" class="hover:text-indigo-500">Contact</a></li>
+    </ul>
+
+    <div class="flex items-center gap-4">
+      <a href="#" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500">
+        <i class="fa-brands fa-github text-lg"></i>
+      </a>
+
+      <a href="#" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500">
+        <i class="fa-brands fa-linkedin-in text-lg"></i>
+      </a>
+
+      <button id="themeToggle" class="text-xl hover:scale-110 transition">🌙</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="relative pt-32 pb-24 overflow-hidden">
+  <div class="absolute -top-32 -left-32 w-[500px] h-[500px]
+    bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400
+    opacity-20 blur-3xl rounded-full"></div>
+
+  <div class="relative max-w-5xl mx-auto px-6">
+    <h1 class="text-4xl md:text-5xl font-heading font-bold text-gray-900 dark:text-white mb-6">
+      About <span class="text-indigo-600 dark:text-indigo-400">Me</span>
+    </h1>
+
+    <p class="text-gray-600 dark:text-gray-400 max-w-2xl leading-relaxed">
+      I’m a BCA student who enjoys building things that actually work.
+      I focus on fundamentals, write clean code, and constantly push myself
+      to understand how real-world systems are built.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CONTENT ================= -->
+<section class="py-20 px-6">
+  <div class="max-w-5xl mx-auto space-y-20">
+
+    <!-- FOCUS AREAS -->
+    <div>
+      <h3 class="font-heading text-2xl font-semibold mb-8 text-gray-900 dark:text-white">
+        What I Focus On <span class="text-indigo-600 dark:text-indigo-400">.</span>
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/10 transition">
+          <h4 class="font-semibold text-lg mb-2">🧠 Problem Solving</h4>
+          <p class="text-sm text-gray-600 dark:text-gray-300">
+            Strong focus on Data Structures & Algorithms to build efficient and logical solutions.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/10 transition">
+          <h4 class="font-semibold text-lg mb-2">💻 Software Development</h4>
+          <p class="text-sm text-gray-600 dark:text-gray-300">
+            Building real-world projects using C++, Java, and modern web technologies.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-xl border border-gray-200 dark:border-gray-700 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/10 transition">
+          <h4 class="font-semibold text-lg mb-2">📊 FinTech Interest</h4>
+          <p class="text-sm text-gray-600 dark:text-gray-300">
+            Exploring how finance and technology intersect in real-world systems.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CURRENTLY LEARNING -->
+    <div>
+      <h3 class="font-heading text-2xl font-semibold mb-8 text-gray-900 dark:text-white">
+        Currently Learning <span class="text-indigo-600 dark:text-indigo-400">.</span>
+      </h3>
+
+      <div class="flex flex-wrap gap-4">
+        <span class="px-5 py-2 rounded-full text-sm bg-black/5 dark:bg-white/5 border">Advanced DSA</span>
+        <span class="px-5 py-2 rounded-full text-sm bg-black/5 dark:bg-white/5 border">React.js</span>
+        <span class="px-5 py-2 rounded-full text-sm bg-black/5 dark:bg-white/5 border">Backend Fundamentals</span>
+        <span class="px-5 py-2 rounded-full text-sm bg-black/5 dark:bg-white/5 border">System Design Basics</span>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div>
+      <h3 class="font-heading text-2xl font-semibold mb-8 text-gray-900 dark:text-white">
+        Education <span class="text-indigo-600 dark:text-indigo-400">.</span>
+      </h3>
+
+      <div class="border-l-2 border-indigo-500 pl-8">
+        <span class="text-sm text-gray-500 dark:text-gray-400">2024 – 2027</span>
+        <h4 class="font-semibold text-lg">Bachelor of Computer Applications (BCA)</h4>
+        <p class="text-gray-600 dark:text-gray-300">Dezyne Ecole College</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-black/10 dark:border-white/10 bg-white dark:bg-[#0b1220]">
+  <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row
+    items-center justify-between gap-6">
+
+    <p class="text-sm text-gray-500 dark:text-gray-400">
+      © 2026 Honey Sadnani.Built with clarity & intent. <p>                  </p>     <a href="https://www.dezyneecole.com/">Dezyne École College</a>
+    </p>
+
+    <div class="flex gap-6 text-gray-500 dark:text-gray-400">
+      <a href="index.html" class="hover:text-gray-900 dark:hover:text-white">Home</a>
+      <a href="about.html" class="hover:text-gray-900 dark:hover:text-white">About</a>
+      <a href="projects.html" class="hover:text-gray-900 dark:hover:text-white">Projects</a>
+      <a href="contact.html" class="hover:text-gray-900 dark:hover:text-white">Contact</a>
+    </div>
+
+    <div class="flex gap-4">
+      <a href="https://github.com/honey-035"><i class="fa-brands fa-github" ></i></a>
+      <a href="https://linkedin.com/in/honey-sadnani-93a9372b6"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ================= THEME TOGGLE ================= -->
+<script src="js/main.js">
+</script>
+
+</body>
+</html>
